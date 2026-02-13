@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Keerthana ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <audio id="bgMusic" loop>
+    <source src="assets/love.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="scene active" id="scene1">
+    <h1>Hey Keerthana ❤️</h1>
+    <p>Someone has something special for you…</p>
+    <button class="main-btn" onclick="nextScene()">Continue 🐾</button>
+  </div>
+
+  <div class="scene" id="scene2">
+    <img src="assets/kitty.png" class="character" alt="Kitty">
+    <div class="bubble">Hi Kittyyy 🐱💕 <br> Someone is waiting for you…</div>
+    <button class="main-btn" onclick="nextScene()">Who? 😳</button>
+  </div>
+
+  <div class="scene" id="scene3">
+    <img src="assets/batman.png" class="character" alt="Batman">
+    <div class="bubble dark">Hey Kitty… <br> I have a serious question 🖤</div>
+    <button class="main-btn" onclick="nextScene()">Okay 😌</button>
+  </div>
+
+  <div class="scene" id="scene4">
+    <h1>Will you be my Valentine? 💖</h1>
+    <div class="choices">
+      <button class="yes" onclick="yesClicked()">YES ❤️</button>
+      <button class="no" id="noBtn">NO 🙃</button>
+    </div>
+    <p id="warning"></p>
+  </div>
+
+  <div class="scene" id="sceneNotes">
+    <div class="notes-container">
+      <div class="note-card">
+        <p>"It doesn't matter how many times I say I love you... I will always love you more than the last time." ❤️</p>
+      </div>
+      <div class="note-card delay-note">
+        <p>"You helped me to become a better man in so many ways... Thank you for everything!" 🌻</p>
+      </div>
+    </div>
+    <button class="main-btn" onclick="nextScene()">See our journey... 📸</button>
+  </div>
+
+  <div class="scene" id="sceneGallery">
+    <h1>Our Memories 📸</h1>
+    <div class="slideshow-container">
+      <div id="slide-frame"><img id="current-slide" src="" alt="Memory"></div>
+      <div class="slide-controls">
+        <button class="nav-btn" onclick="prevSlide()">❮</button>
+        <span id="slide-counter">1 / 71</span>
+        <button class="nav-btn" onclick="nextSlide()">❯</button>
+      </div>
+    </div>
+    <button class="main-btn" id="finish-gallery" onclick="nextScene()" style="display:none;">I have surprises for you... 🎁</button>
+  </div>
+
+  <div class="scene" id="sceneGifts">
+    <h1>Pick your gifts! 🎁</h1>
+    <div class="gift-container">
+      <div class="gift-box" onclick="openGift(1, this)">
+        <div class="gift-emoji">🎁</div>
+        <div class="gift-reward">💐<br><span>A Forever Bouquet</span></div>
+      </div>
+      <div class="gift-box" onclick="openGift(2, this)">
+        <div class="gift-emoji">🎁</div>
+        <div class="gift-reward">🍫<br><span>Infinite Chocolates</span></div>
+      </div>
+      <div class="gift-box" onclick="openGift(3, this)">
+        <div class="gift-emoji">🎁</div>
+        <div class="gift-reward">🎟️<br><span>Golden Ticket:<br>Unlimited Love</span></div>
+      </div>
+    </div>
+    <button class="main-btn" id="to-letter" onclick="nextScene()" style="display:none;">Read my heart... 📜</button>
+  </div>
+
+  <div class="scene" id="sceneLetter">
+    <div class="letter-box">
+      <div class="letter-content">
+        <p class="letter-line">For the whole of Valentine week,</p>
+        <p class="letter-line">I propose to you.</p>
+        <p class="letter-line">You are my rose 🌹</p>
+        <p class="letter-line">and I promise, I’ll never give you to anyone else.</p>
+        <p class="letter-line">Don’t worry about your thorns —</p>
+        <p class="letter-line">they fit perfectly in my fingers,</p>
+        <p class="letter-line">like melted chocolate.</p>
+        <p class="letter-line">If I were a kid,</p>
+        <p class="letter-line">you would’ve replaced my favourite teddy.</p>
+        <p class="letter-line">Only for you,</p>
+        <p class="letter-line">I have preserved my hugs and kisses.</p>
+        <p class="letter-line">Only for you,</p>
+        <p class="letter-line">I have kept my lips waiting</p>
+        <p class="letter-line">to say the word <br><span class="highlight">Valentine ❤️</span></p>
+      </div>
+    </div>
+    <button class="main-btn letter-reveal-btn" onclick="nextScene()">Keep going... ✨</button>
+  </div>
+
+  <div class="scene" id="sceneFinalMessage">
+    <div class="final-message-container">
+      <p class="final-line">You have got...</p>
+      <p class="final-line">arms I want to be wrapped in...</p>
+      <p class="final-line">eyes I can't help but get lost in...</p>
+      <p class="final-line">a voice I could listen to for hours...</p>
+      <p class="final-line">a smile that makes my knees weak...</p>
+      <p class="final-line">a laugh that brightens my day...</p>
+      <p class="final-line">a mind that fascinates me...</p>
+      <p class="final-line">a presence that calms me...</p>
+      <p class="final-line">and a heart that makes me feel so loved...</p>
+      <p class="final-line sinker">And because of all that, you've got me,<br><strong>hook, line, and sinker.</strong> ⚓❤️</p>
+    </div>
+    <button class="main-btn final-reveal-btn" onclick="nextScene()">Forever Yours... 💍</button>
+  </div>
+
+  <div class="scene" id="scene6">
+    <div class="celebration-icon">💝</div>
+    <h1>YAYYYYY 🎉💖</h1>
+    <p>You just made me the happiest person alive 🥹</p>
+    <p class="signature">— Sreekanth ❤️</p>
+    <a href="https://wa.me/918943107120?text=I%20said%20YES!%20💍%20I%20love%20the%20gifts%20and%20memories!%20❤️" class="wa-link">Tell him now! 📱</a>
+  </div>
+
+  <div id="hearts-container"></div>
+  <script src="script.js"></script>
+</body>
+</html>
